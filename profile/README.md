@@ -12,6 +12,9 @@ fallbacks, never faked support.
 | [`camera-ui`](https://github.com/micam-lisa/camera-ui) | The Android app (CameraX UI) |
 | [`camera-core`](https://github.com/micam-lisa/camera-core) | Capture pipeline library |
 | [`eis-engine`](https://github.com/micam-lisa/eis-engine) | EIS negotiation + gyro software fallback + tests |
+| [`camera2x`](https://github.com/micam-lisa/camera2x) | OSS CameraX-style API over direct Camera2 |
+| [`micam-native`](https://github.com/micam-lisa/micam-native) | Clean-room native kernels (C++/JNI) |
+| [`tools`](https://github.com/micam-lisa/tools) | RE pipelines (jadx/Ghidra in GitHub Actions) |
 | [`device-lisa-config`](https://github.com/micam-lisa/device-lisa-config) | `lisa` lens roles, sensor facts, defaults |
 | [`docs`](https://github.com/micam-lisa/docs) | Architecture, dependency map, build guide, status |
 
